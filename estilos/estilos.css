@@ -1,0 +1,40 @@
+/* RESETEO: * , es el selector global  */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* este es un selector de etiqueta */
+/* generar de las cosas generales a las especificas */
+body{
+    background-color: bisque;
+}
+/* selector de clase */
+.contenedor{
+    width: 900px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+span{
+    background-color: orange;
+}
+span.sp2{
+    background-color: red;
+}
+
+span.caja{
+    text-transform: uppercase;
+}
+/* selector de id - selector de identidad*/
+#unico{
+    background-color: green;
+}
+
+.contenido{
+    border: 1px solid black;
+}
+/* SELECTOR COMPUESTO*/
+.contenido h2{
+    background-color: tomato;
+}
